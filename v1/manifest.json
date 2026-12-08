@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "version": 1796740505,
+ "generatedAt": "2026-12-08T23:35+09:00",
+ "files": {
+  "app_data.json": {
+   "sha256": "6629c903b6d7b1fbaa397c3f364e41aad365fb5600b9509b47499b59716a1dcf",
+   "size": 85707
+  },
+  "items.json": {
+   "sha256": "c723c739382318b42ba3d546c6fcd5f7ceff46663c26822ed02869e031655d74",
+   "size": 97957
+  },
+  "practice.json": {
+   "sha256": "a1deffcb53f1e5952f8f7fd07ffa3d65697848b95cb14943e38c4a5eeb69f109",
+   "size": 172015
+  },
+  "support.json": {
+   "sha256": "5a3464bc72d5678467761e8a58ab965d8aafaa6e8502be5b914bba30722776c8",
+   "size": 14967
+  }
+ }
+}

@@ -1,0 +1,299 @@
+{
+  "note": "이달의 지원과 합격 로드맵의 상황별 지원. 매달 말에 다음 달 항목을 채우고 확인한다. 카드마다 출처와 확인한 날을 붙인다.",
+  "checked": "2026-12-02",
+  "items": [
+    {
+      "id": "youth-fee-half-2026",
+      "title": {
+        "ko": "청년 국가기술자격 응시료 50% 할인",
+        "en": "50% off national technical exam fees for young people"
+      },
+      "body": {
+        "ko": "만 34세 이하는 한국산업인력공단이 시행하는 국가기술자격 시험(지게차운전기능사, 정보처리기사 등)을 1년에 3번까지 응시료 반값으로 볼 수 있어요. 큐넷에서 접수할 때 자동으로 할인돼요. 올해 남은 횟수를 확인하세요.",
+        "en": "If you are 34 or younger, you can take national technical exams run by HRD Korea (e.g. forklift operator, information processing engineer) at half price up to 3 times a year. The discount is applied automatically when you apply on Q-Net. Check how many uses you have left this year."
+      },
+      "who": [],
+      "young": true,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "source": {
+        "ko": "고용노동부 카드뉴스(2026. 11. 3.)",
+        "en": "Ministry of Employment and Labor (Nov 3, 2026)"
+      },
+      "sourceUrl": "https://moel.go.kr/news/cardinfo/view.do?bbs_seq=20261100080",
+      "link": "https://www.q-net.or.kr/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "exam-schedule-2027",
+      "title": {
+        "ko": "2027년 국가기술자격 시험 일정 공고 확인",
+        "en": "Watch for the 2027 national technical exam schedule"
+      },
+      "body": {
+        "ko": "2027년 시험 일정은 12월 2일 현재 아직 공고 전이에요. 2026년 일정은 지난해 11월 말에 나왔고 12월 4일에 다시 공고됐어요. 공고가 나오면 큐넷 연간 시험일정에서 먼저 볼 수 있어요.",
+        "en": "As of Dec 2, the 2027 schedule has not been announced. The 2026 schedule came out in late November last year and was re-announced on Dec 4. Once announced, it appears first on the Q-Net yearly schedule."
+      },
+      "who": [],
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "source": {
+        "ko": "고용노동부 공고(2026년도 검정시행계획, 2025. 12. 4.)",
+        "en": "Ministry of Employment and Labor notice (2026 exam plan, Dec 4, 2025)"
+      },
+      "sourceUrl": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20251200287",
+      "link": "https://www.q-net.or.kr/crf021.do?id=crf02101",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "polytech-degree-2027",
+      "title": {
+        "ko": "폴리텍 2027학년도 2년제 학위과정 신입생 모집",
+        "en": "Korea Polytechnics 2027 two-year degree admissions"
+      },
+      "body": {
+        "ko": "전국 28개 캠퍼스 159개 학과에서 5,550명을 뽑아요. 반도체·로봇·자동차·전기 같은 기술 분야예요.",
+        "en": "5,550 places across 159 departments at 28 campuses, in technical fields such as semiconductors, robotics, automotive and electrical."
+      },
+      "who": ["highschool", "jobseeker"],
+      "start": "2026-09-07",
+      "end": "2027-01-22",
+      "deadline": true,
+      "source": {
+        "ko": "SBS Biz(2026. 9. 7.)",
+        "en": "SBS Biz (Sep 7, 2026)"
+      },
+      "sourceUrl": "https://biz.sbs.co.kr/amp/article/20000333054",
+      "link": "https://www.kopo.ac.kr/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "polytech-vocational-2027",
+      "title": {
+        "ko": "폴리텍 2027학년도 직업교육과정 교육생 모집",
+        "en": "Korea Polytechnics 2027 vocational training: applications open"
+      },
+      "body": {
+        "ko": "전국 39개 캠퍼스 201개 학과에서 5,590명을 뽑아요. 교육비는 모두 무료이고 훈련수당도 나와요. 만 15세 이상 구직자는 학력·경력과 관계없이 전문기술과정(10개월)에, 초대졸 이상 39세 이하는 하이테크과정에, 40세 이상은 중장년특화과정에 지원할 수 있어요.",
+        "en": "5,590 places across 201 departments at 39 campuses. Training is free and comes with a training allowance. Job seekers 15 or older can apply for the 10-month specialized skills course regardless of education or experience; college graduates 39 or younger for the high-tech course; people 40 or older for the mid-career course."
+      },
+      "who": ["jobseeker", "midcareer", "student", "highschool"],
+      "start": "2026-11-01",
+      "end": "2027-03-15",
+      "endText": {
+        "ko": "내년 3월 중순까지(캠퍼스·학과마다 다름)",
+        "en": "Until mid-March 2027 (varies by campus and department)"
+      },
+      "source": {
+        "ko": "고용노동부 보도자료(2026. 11. 2.)",
+        "en": "Ministry of Employment and Labor press release (Nov 2, 2026)"
+      },
+      "sourceUrl": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20178",
+      "link": "https://www.kopo.ac.kr/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "youth-first-job-2027",
+      "title": {
+        "ko": "[새해 예고] 청년 첫취업 지원제도 신설",
+        "en": "[Coming in 2027] First-job support for young people"
+      },
+      "body": {
+        "ko": "2027년에 국민취업지원제도 안에 청년 첫취업 지원제도가 새로 생겨요. 취업 경험이 없는 청년도 진로 탐색, 직업훈련, 일 경험, 취업 알선을 이어서 받을 수 있게 해요. 예산이 확정된 뒤 시행되니 1월 발표를 확인하세요. 신청은 고용센터나 고용24에서 해요.",
+        "en": "In 2027 a first-job support track is planned within the National Employment Support Program. Young people with no work experience can get career exploration, job training, work experience and job placement as one package. It starts after the budget is finalized, so watch for the January announcement. Apply at a job center or on Work24."
+      },
+      "who": ["jobseeker", "student"],
+      "young": true,
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "source": {
+        "ko": "고용노동부 카드뉴스(2026. 10. 6.)",
+        "en": "Ministry of Employment and Labor (Oct 6, 2026)"
+      },
+      "sourceUrl": "https://www.moel.go.kr/news/cardinfo/view.do?bbs_seq=20261000161",
+      "checked": "2026-12-02"
+    }
+  ],
+  "links": [
+    {
+      "id": "work24-courses",
+      "title": {
+        "ko": "고용24 국비 훈련과정 찾기",
+        "en": "Find funded training courses (Work24)"
+      },
+      "body": {
+        "ko": "국민내일배움카드·K-디지털 훈련 같은 국비 과정을 지역·분야로 찾아요.",
+        "en": "Search National Tomorrow Learning Card, K-Digital and other funded courses by area and field."
+      },
+      "url": "https://m.work24.go.kr/hr/a/a/1100/trnnCrsInf.do"
+    },
+    {
+      "id": "learning-card",
+      "title": {
+        "ko": "국민내일배움카드 신청 안내",
+        "en": "National Tomorrow Learning Card: how to apply"
+      },
+      "body": {
+        "ko": "재직자·실업자·자영업자 모두 신청할 수 있어요(일부 제외). 카드로 학원·훈련기관 수강료 일부를 지원받아요.",
+        "en": "Employed, unemployed and self-employed people can apply (some exclusions). It covers part of the fees at academies and training centers."
+      },
+      "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
+    },
+    {
+      "id": "kopo",
+      "title": {
+        "ko": "한국폴리텍대학 모집 안내",
+        "en": "Korea Polytechnics admissions"
+      },
+      "body": {
+        "ko": "직업교육과정(교육비 무료, 훈련수당)과 2년제 학위과정 모집을 확인해요.",
+        "en": "Check free vocational courses (with a training allowance) and two-year degree admissions."
+      },
+      "url": "https://www.kopo.ac.kr/"
+    },
+    {
+      "id": "employment-support",
+      "title": {
+        "ko": "고용24(국민취업지원제도·실업급여)",
+        "en": "Work24 (employment support and unemployment benefits)"
+      },
+      "body": {
+        "ko": "구직촉진수당 같은 지원은 소득·재산 조건이 있어요. 해당하는지 고용24에서 확인해요.",
+        "en": "Job-seeking allowances have income and asset conditions. Check whether you qualify on Work24."
+      },
+      "url": "https://www.work24.go.kr/"
+    },
+    {
+      "id": "qnet-schedule",
+      "title": {
+        "ko": "큐넷 연간 국가기술자격 시험일정",
+        "en": "Q-Net yearly exam schedule"
+      },
+      "body": {
+        "ko": "기능사·기사 등 회차별 접수·시험 날짜를 확인해요.",
+        "en": "See application and exam dates for each round."
+      },
+      "url": "https://www.q-net.or.kr/crf021.do?id=crf02101"
+    }
+  ],
+  "situations": {
+    "employed": {
+      "support": [
+        {
+          "ko": "국민내일배움카드는 재직자도 받을 수 있어요. 학원·온라인 과정 수강료 일부를 지원받아요.",
+          "en": "Employed people can also get the National Tomorrow Learning Card to cover part of academy or online course fees."
+        },
+        {
+          "ko": "폴리텍 야간·주말 단기과정으로 일하면서 배울 수 있어요.",
+          "en": "Korea Polytechnics evening and weekend short courses let you learn while working."
+        },
+        {
+          "ko": "같은·비슷한 분야에서 2년 일했으면 산업기사, 4년이면 기사에 응시할 수 있어요.",
+          "en": "With 2 years of work in the same or a similar field you can take 산업기사; with 4 years, 기사."
+        }
+      ],
+      "plan": {
+        "ko": "평일 저녁과 주말 위주로 짠 계획이에요. 온라인 강의와 야간·주말 과정을 먼저 보세요.",
+        "en": "This plan focuses on weekday evenings and weekends. Look at online lectures and evening or weekend courses first."
+      },
+      "links": ["learning-card", "work24-courses", "kopo"]
+    },
+    "jobseeker": {
+      "support": [
+        {
+          "ko": "폴리텍 직업교육과정은 교육비가 무료이고 훈련수당이 나와요.",
+          "en": "Korea Polytechnics vocational courses are free and pay a training allowance."
+        },
+        {
+          "ko": "국민취업지원제도 구직촉진수당(2026년 월 60만 원, 최대 6개월)을 받을 수 있을지도 몰라요. 소득·재산 조건이 있어요.",
+          "en": "You may qualify for the job-seeking allowance of the National Employment Support Program (600,000 won a month in 2026, up to 6 months). Income and asset conditions apply."
+        },
+        {
+          "ko": "실업급여를 받는 동안에는 훈련장려금이 나오지 않아요.",
+          "en": "While you receive unemployment benefits, the training incentive is not paid."
+        }
+      ],
+      "plan": {
+        "ko": "낮 시간에 집중해서 공부하는 계획이에요. 폴리텍·국비 과정은 모집 시기를 놓치지 않게 알림을 켜 두세요.",
+        "en": "This plan uses daytime hours for focused study. Turn on reminders so you do not miss Polytechnics or funded course recruiting."
+      },
+      "links": ["kopo", "work24-courses", "employment-support"]
+    },
+    "student": {
+      "support": [
+        {
+          "ko": "일학습병행으로 일하면서 배우고 자격을 딸 수 있어요.",
+          "en": "Work-study dual programs let you work, learn and earn a certificate."
+        },
+        {
+          "ko": "졸업 학년부터 국민내일배움카드를 받을 수 있어요.",
+          "en": "You can get the National Tomorrow Learning Card from your final year."
+        },
+        {
+          "ko": "관련 학과 4년제 졸업예정자(106학점 이상)는 기사, 전문대 졸업예정자는 산업기사에 응시할 수 있어요.",
+          "en": "Final-year students in a related 4-year program (106+ credits) can take 기사; 2-year college final-year students can take 산업기사."
+        }
+      ],
+      "plan": {
+        "ko": "학기 중에는 가볍게, 방학에 집중하는 계획이에요. 졸업 전 시험 회차를 노려 보세요.",
+        "en": "Keep it light during the semester and focus during breaks. Aim for an exam round before you graduate."
+      },
+      "links": ["work24-courses", "learning-card"]
+    },
+    "highschool": {
+      "support": [
+        {
+          "ko": "학교의 과정평가형 과정으로 배우면서 자격을 딸 수 있어요.",
+          "en": "Your school's course-based qualification program lets you earn a certificate while you learn."
+        },
+        {
+          "ko": "기능사는 응시자격 제한이 없어 지금 바로 도전할 수 있어요.",
+          "en": "기능사 exams have no eligibility requirements, so you can take one now."
+        }
+      ],
+      "plan": {
+        "ko": "학교 시험 기간을 피해서 짠 계획이에요.",
+        "en": "Plan around your school exam periods."
+      },
+      "links": ["qnet-schedule"]
+    },
+    "midcareer": {
+      "support": [
+        {
+          "ko": "폴리텍 중장년특화과정(40세 이상)에서 교육비 없이 배울 수 있어요.",
+          "en": "Korea Polytechnics mid-career courses (age 40+) are free."
+        },
+        {
+          "ko": "이전 직장 경력도 4대보험 가입 이력과 경력증명서로 인정받을 수 있어요.",
+          "en": "Past work can count as experience with your social insurance record and a certificate of employment."
+        }
+      ],
+      "plan": {
+        "ko": "전기·자동차정비처럼 중장년 수요가 많은 종목이 좋아요. 무리하지 않고 꾸준히 하는 계획이에요.",
+        "en": "Fields with strong demand for mid-career workers, like electrical work and auto maintenance, are good choices. This plan keeps a steady pace."
+      },
+      "links": ["kopo", "learning-card", "work24-courses"]
+    },
+    "selfemployed": {
+      "support": [
+        {
+          "ko": "자영업자도 국민내일배움카드를 받을 수 있어요.",
+          "en": "Self-employed people can also get the National Tomorrow Learning Card."
+        },
+        {
+          "ko": "훈련장려금은 월 최대 36만 원이에요(조건 있음).",
+          "en": "The training incentive is up to 360,000 won a month (conditions apply)."
+        },
+        {
+          "ko": "영세 자영업자는 폴리텍 중장년특화과정도 볼 수 있어요.",
+          "en": "Small business owners can also look at Korea Polytechnics mid-career courses."
+        }
+      ],
+      "plan": {
+        "ko": "영업 시간을 피해서 짠 계획이에요.",
+        "en": "This plan avoids your business hours."
+      },
+      "links": ["learning-card", "work24-courses"]
+    }
+  }
+}
