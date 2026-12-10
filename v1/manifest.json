@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "version": 1796851564,
- "generatedAt": "2026-12-10T06:26+09:00",
+ "version": 1796861654,
+ "generatedAt": "2026-12-10T09:14+09:00",
  "files": {
   "app_data.json": {
-   "sha256": "6629c903b6d7b1fbaa397c3f364e41aad365fb5600b9509b47499b59716a1dcf",
-   "size": 85707
+   "sha256": "f72f27091ae67a6667bf501ab77bd3704b89a0596df97a52e84b80f53387eae1",
+   "size": 186383
   },
   "items.json": {
-   "sha256": "c723c739382318b42ba3d546c6fcd5f7ceff46663c26822ed02869e031655d74",
+   "sha256": "6fd58f9520ffb595a5fe8bc4ba931a1b54c792226c0c2243fe32985cbdc46be6",
    "size": 97957
   },
   "practice.json": {
@@ -18,6 +18,10 @@
   "support.json": {
    "sha256": "5a3464bc72d5678467761e8a58ab965d8aafaa6e8502be5b914bba30722776c8",
    "size": 14967
+  },
+  "ads.json": {
+   "sha256": "bfea542cc347cf4f445d01379308e079c4d04f81ed1bdfeca5050452a37c2eaf",
+   "size": 397
   }
  }
 }
