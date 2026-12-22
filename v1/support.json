@@ -1,6 +1,6 @@
 {
   "note": "이달의 지원과 합격 로드맵의 상황별 지원. 매달 말에 다음 달 항목을 채우고 확인한다. 카드마다 출처와 확인한 날을 붙인다.",
-  "checked": "2026-12-02",
+  "checked": "2026-12-22",
   "items": [
     {
       "id": "youth-fee-half-2026",
@@ -27,23 +27,53 @@
     {
       "id": "exam-schedule-2027",
       "title": {
-        "ko": "2027년 국가기술자격 시험 일정 공고 확인",
-        "en": "Watch for the 2027 national technical exam schedule"
+        "ko": "2027년 국가기술자격 시험 일정이 나왔어요",
+        "en": "The 2027 national technical exam schedule is out"
       },
       "body": {
-        "ko": "2027년 시험 일정은 12월 2일 현재 아직 공고 전이에요. 2026년 일정은 지난해 11월 말에 나왔고 12월 4일에 다시 공고됐어요. 공고가 나오면 큐넷 연간 시험일정에서 먼저 볼 수 있어요.",
-        "en": "As of Dec 2, the 2027 schedule has not been announced. The 2026 schedule came out in late November last year and was re-announced on Dec 4. Once announced, it appears first on the Q-Net yearly schedule."
+        "ko": "1회 필기 원서 접수는 기능사가 1월 5일~8일, 기사·산업기사가 1월 18일~21일이에요. 지게차·굴착기·조리·제과제빵·미용 같은 상시 시험은 1월 5일부터 접수해요. 종목마다 시행 회차가 다르니, 자격증 화면에서 내 시험 일정을 확인하세요.",
+        "en": "Round 1 written exam applications: Jan 5-8 for 기능사, Jan 18-21 for 기사 and 산업기사. Year-round exams such as forklift, excavator, cooking, baking and beauty open on Jan 5. Rounds differ by certificate, so check the dates on your certificate's page."
       },
       "who": [],
       "start": "2026-12-01",
-      "end": "2026-12-31",
-      "source": {
-        "ko": "고용노동부 공고(2026년도 검정시행계획, 2025. 12. 4.)",
-        "en": "Ministry of Employment and Labor notice (2026 exam plan, Dec 4, 2025)"
+      "end": "2027-01-21",
+      "endText": {
+        "ko": "기능사 1월 5~8일, 기사·산업기사 1월 18~21일 접수",
+        "en": "Apply Jan 5-8 (기능사) or Jan 18-21 (기사, 산업기사)"
       },
-      "sourceUrl": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20251200287",
+      "source": {
+        "ko": "한국산업인력공단 공고 제2026-195호(2026. 11. 27.), 제2026-229호(2026. 12. 22.)",
+        "en": "HRD Korea notices No. 2026-195 (Nov 27, 2026) and 2026-229 (Dec 22, 2026)"
+      },
+      "sourceUrl": "https://www.q-net.or.kr/man004.do?id=man00402&gSite=Q&BOARD_ID=Q001&ARTL_SEQ=5283125",
       "link": "https://www.q-net.or.kr/crf021.do?id=crf02101",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "youth-fee-2027-check",
+      "title": {
+        "ko": "청년 응시료 50% 할인, 새해에도 되는지 확인하세요",
+        "en": "Check whether the 50% youth exam fee discount continues in 2027"
+      },
+      "body": {
+        "ko": "2026년에는 만 34세 이하가 큐넷에서 접수할 때 1년에 3번까지 응시료를 반값으로 냈어요. 2027년에도 이어지는지는 12월 22일까지 공식 발표를 찾지 못했어요. 접수할 때 결제 금액에 할인이 들어갔는지 큐넷에서 꼭 확인하세요.",
+        "en": "In 2026, people 34 or younger paid half price up to 3 times a year when applying on Q-Net. As of Dec 22 we could not find an official announcement for 2027. Check on Q-Net whether the discount is applied when you pay."
+      },
+      "who": [],
+      "young": true,
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "endText": {
+        "ko": "접수할 때 큐넷에서 확인",
+        "en": "Check on Q-Net when you apply"
+      },
+      "source": {
+        "ko": "고용노동부 카드뉴스(2026. 11. 3., 2026년 지원 안내)",
+        "en": "Ministry of Employment and Labor (Nov 3, 2026, about the 2026 program)"
+      },
+      "sourceUrl": "https://moel.go.kr/news/cardinfo/view.do?bbs_seq=20261100080",
+      "link": "https://www.q-net.or.kr/",
+      "checked": "2026-12-22"
     },
     {
       "id": "polytech-degree-2027",
