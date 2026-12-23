@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 1797973839,
- "generatedAt": "2026-12-23T06:10+09:00",
+ "version": 1798060395,
+ "generatedAt": "2026-12-24T06:13+09:00",
  "files": {
   "app_data.json": {
    "sha256": "8f3e6fde225b9196818a1f924f6363c833548ccba2e21717ecec6582136d2874",
@@ -20,8 +20,8 @@
    "size": 16719
   },
   "ads.json": {
-   "sha256": "bfea542cc347cf4f445d01379308e079c4d04f81ed1bdfeca5050452a37c2eaf",
-   "size": 397
+   "sha256": "f83f034bdf1d6b2f1ae6e4eecb2b09b435586984b1c50a038453b74478005990",
+   "size": 599
   }
  }
 }

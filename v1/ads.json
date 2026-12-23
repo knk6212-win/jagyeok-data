@@ -1,6 +1,6 @@
 {
  "note": "자격증 하나로 광고 설정. 앱(lib/ads.dart)이 하루 한 번 받아 간다. 빠진 값은 앱의 기본값을 쓴다.",
- "updated": "2026-12-10",
+ "updated": "2026-12-23",
  "enabled": true,
  "banner": true,
  "bannerOff": [],
@@ -11,5 +11,15 @@
  "unitsEvery": 3,
  "adFreeOffer": true,
  "adFreeMinutes": 120,
- "finalMockReward": true
+ "finalMockReward": true,
+ "points": true,
+ "pointGift": 40,
+ "pointPerAd": 10,
+ "pointAdsPerDay": 10,
+ "pointNoAdPerDay": 3,
+ "pointDaily": 5,
+ "pointMock": 20,
+ "pointMockFree": 1,
+ "pointAdFree": 30,
+ "pointAdFreeHours": 24
 }
