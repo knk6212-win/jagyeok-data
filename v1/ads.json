@@ -1,7 +1,7 @@
 {
- "note": "자격증 하나로 광고 설정. 앱(lib/ads.dart)이 하루 한 번 받아 간다. 빠진 값은 앱의 기본값을 쓴다.",
- "updated": "2026-12-23",
- "enabled": true,
+ "note": "자격증 하나로 광고 설정. 앱(lib/ads.dart)이 하루 한 번 받아 간다. 빠진 값은 앱의 기본값을 쓴다. enabled가 false면 광고와 포인트를 쓰지 않고 모의고사를 모두 그냥 연다.",
+ "updated": "2026-12-25",
+ "enabled": false,
  "banner": true,
  "bannerOff": [],
  "interstitial": true,
