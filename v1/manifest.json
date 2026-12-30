@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "version": 1798171455,
- "generatedAt": "2026-12-25T13:04+09:00",
+ "version": 1798606700,
+ "generatedAt": "2026-12-30T13:58+09:00",
  "files": {
   "app_data.json": {
-   "sha256": "8f3e6fde225b9196818a1f924f6363c833548ccba2e21717ecec6582136d2874",
+   "sha256": "213236533d5a18a4c0d55b8da3d7dbff0b5f5b7e38af313dbb0cd0ea0b300577",
    "size": 331548
   },
   "items.json": {
